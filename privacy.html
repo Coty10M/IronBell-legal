@@ -72,26 +72,30 @@
       <ul>
         <li><strong>Sveglie di sistema (AlarmKit):</strong> utilizzato esclusivamente per programmare, mostrare (su Lock Screen, Dynamic Island e StandBy) e far suonare le tue sveglie e i controlli Wake-Up Check.</li>
         <li><strong>Fotocamera (AVFoundation e Apple Vision):</strong> utilizzata solo durante la registrazione o la verifica della missione <em>Barcode/QR</em> e per il conteggio in tempo reale degli <em>Squat</em> tramite rilevamento della posa (<code>VNDetectHumanBodyPoseRequest</code>). Tutti i fotogrammi vengono elaborati istantaneamente in memoria sul dispositivo e <strong>non vengono mai registrati, salvati come foto/video né trasmessi all'esterno</strong>. Per i codici a barre viene salvato localmente solo il valore testuale del codice e l'etichetta scelta dall'utente.</li>
-        <li><strong>Movimento e Fitness (CoreMotion / CMPedometer):</strong> utilizzato solo durante la missione <em>Passi</em> per verificare i passi reali effettuati. I dati di movimento vengono letti sul dispositivo in tempo reale e non vengono esportati né condivisi.</li>
+        <li><strong>Movimento e Fitness (CoreMotion / Accelerometro &amp; CMPedometer):</strong> utilizzato solo durante le missioni <em>Scuoti</em> e <em>Passi</em> per rilevare le scosse o i passi reali effettuati. I dati di movimento vengono elaborati sul dispositivo in tempo reale e non vengono esportati né condivisi.</li>
+        <li><strong>File Audio importati (opzionale):</strong> se scegli di importare un file audio dal tuo iPhone (es. MP3, M4A, WAV o Memo Vocale), il file viene copiato esclusivamente nella cartella locale dell'app sul tuo dispositivo e non viene mai caricato su server esterni.</li>
       </ul>
 
-      <h2>4. Sincronizzazione iCloud opzionale (IronBell Pro)</h2>
+      <h2>4. Web Radio Live (opzionale)</h2>
+      <p>Se scegli una stazione <strong>Web Radio Live</strong> (o inserisci un URL stream personalizzato), l'app stabilisce una connessione audio diretta dal tuo dispositivo verso il server pubblico della stazione radio scelta, al solo scopo di riprodurre lo stream. IronBell non interpone server propri, non registra ciò che ascolti e non raccoglie dati di navigazione. In assenza di connessione, l'app attiva automaticamente il tono locale di sicurezza.</p>
+
+      <h2>5. Sincronizzazione iCloud opzionale (IronBell Pro)</h2>
       <p>Se sei un utente IronBell Pro e scegli di attivare il backup/sincronizzazione iCloud, i dati delle tue sveglie e statistiche vengono sincronizzati tramite <strong>Apple CloudKit</strong> nel tuo database privato iCloud. Tali dati sono protetti dal tuo Apple Account e regolati dalla <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy di Apple</a>. Lo sviluppatore non ha accesso ai dati memorizzati nel tuo iCloud privato.</p>
 
-      <h2>5. Acquisti In-App e Abbonamenti</h2>
+      <h2>6. Acquisti In-App e Abbonamenti</h2>
       <p>Gli abbonamenti (Mensile, Annuale con prova gratuita) e l'acquisto Lifetime sono elaborati interamente da Apple tramite <strong>StoreKit 2</strong> e l'App Store. Lo sviluppatore non riceve né conserva alcun dato di pagamento, numero di carta o indirizzo di fatturazione.</p>
 
-      <h2>6. Comunicazioni di supporto</h2>
+      <h2>7. Comunicazioni di supporto</h2>
       <p>Se ci contatti via email a <a href="mailto:coticapp@gmail.com">coticapp@gmail.com</a>, utilizzeremo il tuo indirizzo email e le informazioni che scegli di condividere esclusivamente per rispondere alla tua richiesta di assistenza. Non utilizzeremo mai il tuo indirizzo per marketing né lo condivideremo con terze parti.</p>
 
-      <h2>7. Minori</h2>
+      <h2>8. Minori</h2>
       <p>IronBell non raccoglie consapevolmente dati personali di minori di 13 anni (o della diversa età minima prevista dalla normativa locale).</p>
 
-      <h2>8. Diritti dell'utente (GDPR)</h2>
+      <h2>9. Diritti dell'utente (GDPR)</h2>
       <p>Poiché tutti i dati dell'app risiedono sul tuo dispositivo (e, se abilitato, nel tuo account iCloud privato), hai il controllo completo su di essi: puoi modificarli o eliminarli in qualsiasi momento dall'app, disinstallando IronBell o gestendo i dati iCloud nelle impostazioni di iOS.</p>
       <p>Per qualsiasi richiesta relativa ai tuoi diritti ai sensi del Regolamento (UE) 2016/679 (GDPR) — inclusi accesso, rettifica o cancellazione di eventuali email di supporto — scrivi a <a href="mailto:coticapp@gmail.com">coticapp@gmail.com</a>.</p>
 
-      <h2>9. Modifiche alla presente informativa</h2>
+      <h2>10. Modifiche alla presente informativa</h2>
       <p>Eventuali aggiornamenti a questa Informativa sulla Privacy saranno pubblicati su questa pagina con la relativa data di modifica.</p>
     </article>
 
@@ -113,26 +117,30 @@
       <ul>
         <li><strong>System Alarms (AlarmKit):</strong> Used exclusively to schedule, display (on Lock Screen, Dynamic Island, and StandBy), and sound your alarms and Wake-Up Checks.</li>
         <li><strong>Camera (AVFoundation &amp; Apple Vision):</strong> Used solely during <em>Barcode/QR</em> setup and verification, and for real-time <em>Squat</em> counting via on-device body-pose detection (<code>VNDetectHumanBodyPoseRequest</code>). Camera frames are processed ephemerally in memory on your device and are <strong>never recorded, saved as photos or videos, or transmitted off your device</strong>. For barcodes, only the decoded barcode string and your chosen label are saved locally.</li>
-        <li><strong>Motion &amp; Fitness (CoreMotion / CMPedometer):</strong> Used solely during the <em>Steps</em> mission to verify real walking steps. Motion data is processed on-device in real time and is never exported or shared.</li>
+        <li><strong>Motion &amp; Fitness (CoreMotion / Accelerometer &amp; CMPedometer):</strong> Used solely during the <em>Shake</em> and <em>Steps</em> missions to verify real shakes or walking steps. Motion data is processed on-device in real time and is never exported or shared.</li>
+        <li><strong>Imported Audio Files (optional):</strong> If you choose to import an audio file from your iPhone (e.g., MP3, M4A, WAV, or Voice Memo), the file is copied strictly inside the app's local storage on your device and is never uploaded to external servers.</li>
       </ul>
 
-      <h2>4. Optional iCloud Sync (IronBell Pro)</h2>
+      <h2>4. Live Web Radio (optional)</h2>
+      <p>If you select a <strong>Live Web Radio</strong> station (or add a custom stream URL), the app connects directly from your device to the chosen public radio stream solely to play audio. IronBell operates no intermediary servers, does not log your listening activity, and collects no browsing data. If offline, the app automatically falls back to your local backup alarm tone.</p>
+
+      <h2>5. Optional iCloud Sync (IronBell Pro)</h2>
       <p>If you subscribe to IronBell Pro and choose to enable iCloud Sync, your alarms and wake-up history are synced via <strong>Apple CloudKit</strong> into your personal private iCloud database. This data is governed by your Apple Account and <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a>. The developer cannot access your private iCloud container.</p>
 
-      <h2>5. In-App Purchases &amp; Subscriptions</h2>
+      <h2>6. In-App Purchases &amp; Subscriptions</h2>
       <p>All subscriptions (Monthly, Annual with 7-day free trial) and Lifetime purchases are processed exclusively by Apple through <strong>StoreKit 2</strong> and the App Store. The developer never receives or stores your payment card or billing information.</p>
 
-      <h2>6. Support Communications</h2>
+      <h2>7. Support Communications</h2>
       <p>If you email <a href="mailto:coticapp@gmail.com">coticapp@gmail.com</a> for support, we use your email address and message content strictly to respond to your inquiry. We never use your email for marketing or share it with third parties.</p>
 
-      <h2>7. Children's Privacy</h2>
+      <h2>8. Children's Privacy</h2>
       <p>IronBell does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
 
-      <h2>8. Your Rights (GDPR &amp; Privacy Rights)</h2>
+      <h2>9. Your Rights (GDPR &amp; Privacy Rights)</h2>
       <p>Because all app data resides directly on your device (and optionally in your private iCloud account), you have full control to view, edit, or delete it at any time within the app, by uninstalling IronBell, or via iOS iCloud settings.</p>
       <p>To exercise any data rights under GDPR or applicable privacy laws—such as requesting deletion of support emails—contact <a href="mailto:coticapp@gmail.com">coticapp@gmail.com</a>.</p>
 
-      <h2>9. Changes to This Privacy Policy</h2>
+      <h2>10. Changes to This Privacy Policy</h2>
       <p>Any updates to this Privacy Policy will be posted on this page with an updated revision date.</p>
     </article>
   </main>
